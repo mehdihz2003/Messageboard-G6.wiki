@@ -6,6 +6,6 @@
 - [Matti](https://github.com/mattiwalli)  
 
 ## Features
-- Live Updates (10s Interval)
+- 10s Interval Updates
 - Profanity Filter
 - Like and Dislike

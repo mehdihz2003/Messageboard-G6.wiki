@@ -11,3 +11,5 @@ Our design looks and feels like post-it notes and can be placed at random positi
 <img width="225" alt="426979847-0204156d-9757-44f5-8c5f-1152aa5b494e" src="https://github.com/user-attachments/assets/59e9f4de-ddd9-405e-a9f6-165bd8596baf" />
 <img width="235" alt="426979863-1ca77efc-4fd4-4a90-a5d8-690f4936a3e1" src="https://github.com/user-attachments/assets/167b8be0-c978-45ab-b044-2611b015c9d0" />
 <img width="248" alt="426979894-ed2711aa-390e-412a-be8d-683a69180734" src="https://github.com/user-attachments/assets/b3a12680-60ff-4ea9-93b7-02f7c4d34133" />
+<img width="247" alt="426979929-ee4b7107-c882-4140-a68a-659b128355f9" src="https://github.com/user-attachments/assets/a61398d4-b261-4f16-b11a-0674d0faf2a0" />
+

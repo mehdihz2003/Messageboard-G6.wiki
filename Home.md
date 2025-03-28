@@ -14,3 +14,4 @@
 
 [Kimiya](https://github.com/Kimiya777)
 - Audio implementation
+- Ban usernames

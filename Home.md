@@ -2,16 +2,29 @@
 
 ## Contributors
 [Mehdi HZ](https://github.com/mehdihz2003)  
-- 10s Interval Updates
+- Project leader
+- Add messages to Firebase
+- Live Update
 - Profanity Filter
+- Firebase SDK implementation
+
 
 [Leon DE](https://github.com/leondenengelsen)  
 - Design
 - CSS
+- Drag and Drop Eraser (remove messages from Firebase)
+- Post-It random rotationn
+- Color Picker
 
 [Matti W](https://github.com/mattiwalli)  
 - Like and Dislike
+- Rotation animation
+- Dark or Light mode
+- Reset Button (removes all messages from Firebase)
 
 [Kimiya](https://github.com/Kimiya777)
 - Audio implementation
 - Ban usernames
+
+[Linn](https://github.com/munchkin870411)
+- Search for user or content

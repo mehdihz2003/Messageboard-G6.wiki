@@ -24,6 +24,7 @@
 [Kimiya](https://github.com/Kimiya777)
 - Audio when posting message
 - Ban usernames
+- Show which messages are new
 
 [Linn](https://github.com/munchkin870411)
 - Search for user or content

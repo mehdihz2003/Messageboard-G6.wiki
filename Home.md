@@ -8,12 +8,11 @@
 - Profanity Filter
 - Firebase SDK implementation
 
-
 [Leon DE](https://github.com/leondenengelsen)  
 - Design
 - CSS
 - Drag and Drop Eraser (remove messages from Firebase)
-- Post-It random rotationn
+- Post-It random rotation
 - Color Picker
 
 [Matti W](https://github.com/mattiwalli)  
@@ -23,7 +22,7 @@
 - Reset Button (removes all messages from Firebase)
 
 [Kimiya](https://github.com/Kimiya777)
-- Audio implementation
+- Audio when posting message
 - Ban usernames
 
 [Linn](https://github.com/munchkin870411)

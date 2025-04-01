@@ -9,4 +9,5 @@
 ## Reset Button
 ## Audio
 ## Ban usernames
+## New messages highlight
 ## Search for user or content

@@ -1,9 +1,7 @@
-# Feature made by [Mehdi HZ](https://github.com/mehdihz2003)
+# Features made by [Mehdi HZ](https://github.com/mehdihz2003)
 ## Live Update
 Whenever changes occur in the `messages` endpoint in Firebase, a higher-order function is triggered to update the displayed messages in real time. This ensures a smooth and seamless user experience when interacting with the website.
 ## Profanity Filter
-Feature made by [Mehdi HZ](https://github.com/mehdihz2003)
-
 When a user posts a message, it is processed by a function that scans for profanity. If any profanity is detected, each letter in the offending word is replaced with an asterisk (`*`).
 ## Drag and Drop Eraser
 Feature made by [Leon DE](https://github.com/leondenengelsen)

@@ -1,6 +1,5 @@
-### Live Update
-Feature made by [Mehdi HZ](https://github.com/mehdihz2003)
-
+# Feature made by [Mehdi HZ](https://github.com/mehdihz2003)
+## Live Update
 Whenever changes occur in the `messages` endpoint in Firebase, a higher-order function is triggered to update the displayed messages in real time. This ensures a smooth and seamless user experience when interacting with the website.
 ## Profanity Filter
 Feature made by [Mehdi HZ](https://github.com/mehdihz2003)

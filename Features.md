@@ -1,4 +1,4 @@
-## Live Update
+### Live Update
 Feature made by [Mehdi HZ](https://github.com/mehdihz2003)
 
 Whenever changes occur in the `messages` endpoint in Firebase, a higher-order function is triggered to update the displayed messages in real time. This ensures a smooth and seamless user experience when interacting with the website.

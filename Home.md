@@ -21,10 +21,10 @@
 - Dark or Light mode
 - Reset Button (removes all messages from Firebase)
 
-[Kimiya](https://github.com/Kimiya777)
+[Kimiya MF](https://github.com/Kimiya777)
 - Audio when posting message
 - Ban usernames
 - New messages highlight
 
-[Linn](https://github.com/munchkin870411)
+[Linn AS](https://github.com/munchkin870411)
 - Search for user or content

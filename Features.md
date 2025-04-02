@@ -3,46 +3,19 @@
 Whenever changes occur in the `messages` endpoint in Firebase, a higher-order function is triggered to update the displayed messages in real time. This ensures a smooth and seamless user experience when interacting with the website.
 ## Profanity Filter
 When a user posts a message, it is processed by a function that scans for profanity. If any profanity is detected, each letter in the offending word is replaced with an asterisk (`*`).
+# Features made by [Leon DE](https://github.com/leondenengelsen)
 ## Drag and Drop Eraser
-Feature made by [Leon DE](https://github.com/leondenengelsen)
-
-
 ## Post-It random rotation
-Feature made by [Leon DE](https://github.com/leondenengelsen)
-
-
 ## Color Picker
-Feature made by [Leon DE](https://github.com/leondenengelsen)
-
-
+# Features made by [Matti W](https://github.com/mattiwalli)  
 ## Like and Dislike
-Feature made by [Matti W](https://github.com/mattiwalli)  
-
-
-## Rotation animation
-Feature made by [Matti W](https://github.com/mattiwalli)  
-
-
+## Rotation animation 
 ## Dark and Light mode
-Feature made by [Matti W](https://github.com/mattiwalli)  
-
-
 ## Reset Button
-Feature made by [Matti W](https://github.com/mattiwalli)  
-
-
+# Features made by [Kimiya](https://github.com/Kimiya777)
 ## Audio
-Feature made by [Kimiya](https://github.com/Kimiya777)
-
-
 ## Ban usernames
-Feature made by [Kimiya](https://github.com/Kimiya777)
-
-
 ## New messages highlight
-Feature made by [Kimiya](https://github.com/Kimiya777)
-
-
+#Feature made by [Linn](https://github.com/munchkin870411)
 ## Search for user or content
-Feature made by [Linn](https://github.com/munchkin870411)
 

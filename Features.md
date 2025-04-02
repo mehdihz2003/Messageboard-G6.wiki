@@ -19,33 +19,33 @@ Feature made by [Leon DE](https://github.com/leondenengelsen)
 
 
 ## Like and Dislike
-[Matti W](https://github.com/mattiwalli)  
+Feature made by [Matti W](https://github.com/mattiwalli)  
 
 
 ## Rotation animation
-[Matti W](https://github.com/mattiwalli)  
+Feature made by [Matti W](https://github.com/mattiwalli)  
 
 
 ## Dark and Light mode
-[Matti W](https://github.com/mattiwalli)  
+Feature made by [Matti W](https://github.com/mattiwalli)  
 
 
 ## Reset Button
-[Matti W](https://github.com/mattiwalli)  
+Feature made by [Matti W](https://github.com/mattiwalli)  
 
 
 ## Audio
-[Kimiya](https://github.com/Kimiya777)
+Feature made by [Kimiya](https://github.com/Kimiya777)
 
 
 ## Ban usernames
-[Kimiya](https://github.com/Kimiya777)
+Feature made by [Kimiya](https://github.com/Kimiya777)
 
 
 ## New messages highlight
-[Kimiya](https://github.com/Kimiya777)
+Feature made by [Kimiya](https://github.com/Kimiya777)
 
 
 ## Search for user or content
-[Linn](https://github.com/munchkin870411)
+Feature made by [Linn](https://github.com/munchkin870411)
 

@@ -18,4 +18,3 @@ When a user posts a message, it is processed by a function that scans for profan
 ## New messages highlight
 #Feature made by [Linn](https://github.com/munchkin870411)
 ## Search for user or content
-

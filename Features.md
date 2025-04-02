@@ -12,9 +12,9 @@ When a user posts a message, it is processed by a function that scans for profan
 ## Rotation animation 
 ## Dark and Light mode
 ## Reset Button
-# Features made by [Kimiya](https://github.com/Kimiya777)
+# Features made by [Kimiya MF](https://github.com/Kimiya777)
 ## Audio
 ## Ban usernames
 ## New messages highlight
-# Feature made by [Linn](https://github.com/munchkin870411)
+# Feature made by [Linn AS](https://github.com/munchkin870411)
 ## Search for user or content

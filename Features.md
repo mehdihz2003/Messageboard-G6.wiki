@@ -5,7 +5,7 @@ Whenever changes occur in the `messages` endpoint in Firebase, a higher-order fu
 ## Profanity Filter
 Feature made by [Mehdi HZ](https://github.com/mehdihz2003)
 
-When a user posts a message, the message goes through a function that checks for profanity. If profanity is detected, it gets replaced with * characters for each letter in the profanity.
+When a user posts a message, it is processed by a function that scans for profanity. If any profanity is detected, each letter in the offending word is replaced with an asterisk (`*`).
 ## Drag and Drop Eraser
 ## Post-It random rotation
 ## Color Picker

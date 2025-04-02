@@ -10,7 +10,7 @@ When a user posts a message, it is processed by a function that scans for profan
 # Features made by [Matti W](https://github.com/mattiwalli)  
 ## Like and Dislike
 ## Rotation animation 
-## Dark and Light mode
+## Dark mode
 ## Reset Button
 # Features made by [Kimiya MF](https://github.com/Kimiya777)
 ## Audio

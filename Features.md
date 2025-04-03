@@ -26,6 +26,7 @@ Pressing on the user of a post-it makes a ban button appear. Pressing the ban bu
 Messages no older that an hour have a New tag attached to them. The tag disappears after an hour.
 ## Feature made by [Linn AS](https://github.com/munchkin870411)
 ### Search for user or content
-Using a search bar at the bottom of the screens allows user to filter post-it messages based on either username or content of the post-it message.
+Using a search bar at the bottom of the screens allows user to filter post-it messages based on either username or content of the post-it message. There is no need to press enter on a button as the search is done dynamically after input.
 ## Feature made by [Ida L](https://github.com/MetalMuffin)
 ### Fireworks when posting messages
+Fireworks are displayed when posting a new message

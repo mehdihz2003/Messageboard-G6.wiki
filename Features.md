@@ -9,9 +9,13 @@ When a user posts a message, it is processed by a function that scans for profan
 ## Color Picker
 # Features made by [Matti W](https://github.com/mattiwalli)  
 ## Like and Dislike
+I created a like and dislike system for messages, where users can express their preferences. Each time a user likes or dislikes a message, the data is updated in real-time in Firebase, ensuring that the feedback is stored and reflected across all devices instantly.
 ## Rotation animation 
+I added animations using anime.js to make the page more dynamic. These animations help create smooth transitions and effects, enhancing the user experience by making the interface visually engaging and interactive
 ## Dark mode
+I implemented a dark mode toggle button that allows users to switch between light and dark themes. This feature improves readability and reduces eye strain, providing a more comfortable viewing experience in different lighting conditions.
 ## Reset Button
+This feature adds a button that allows users to remove all messages from the project board at once. It's useful for clearing out old or unnecessary messages, making it easier to keep the board organized and focused on current tasks and discussions.
 # Features made by [Kimiya MF](https://github.com/Kimiya777)
 ## Audio
 ## Ban usernames

@@ -14,13 +14,13 @@ I created a like and dislike system for messages, where users can express their 
 I added animations using anime.js to make the page more dynamic. These animations help create smooth transitions and effects, enhancing the user experience by making the interface visually engaging and interactive
 ## Dark mode
 I implemented a dark mode toggle button that allows users to switch between light and dark themes. This feature improves readability and reduces eye strain, providing a more comfortable viewing experience in different lighting conditions.
-### Reset Button
+## Reset Button
 This feature adds a button that allows users to remove all messages from the project board at once. It's useful for clearing out old or unnecessary messages, making it easier to keep the board organized and focused on current tasks and discussions.
-# Features made by [Kimiya MF](https://github.com/Kimiya777)
-## Audio
-## Ban usernames
-## New messages highlight
-# Feature made by [Linn AS](https://github.com/munchkin870411)
-## Search for user or content
-# Feature made by [Ida L](https://github.com/MetalMuffin)
-## Fireworks when posting messages
+## Features made by [Kimiya MF](https://github.com/Kimiya777)
+### Audio
+### Ban usernames
+### New messages highlight
+## Feature made by [Linn AS](https://github.com/munchkin870411)
+### Search for user or content
+## Feature made by [Ida L](https://github.com/MetalMuffin)
+### Fireworks when posting messages

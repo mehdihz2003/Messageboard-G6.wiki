@@ -29,5 +29,5 @@
 [Linn AS](https://github.com/munchkin870411)
 - Search for user or content
 
-[Ida Lindkvist](https://github.com/MetalMuffin)
+[Ida L](https://github.com/MetalMuffin)
 - Fireworks when posting messages

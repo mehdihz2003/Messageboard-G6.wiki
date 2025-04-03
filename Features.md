@@ -19,9 +19,13 @@ This feature adds a button that allows users to remove all messages from the pro
 # Contributors from other groups
 ## Features made by [Kimiya MF](https://github.com/Kimiya777)
 ### Audio
+Audio is played when posting a new message
 ### Ban usernames
+Pressing on the user of a post-it makes a ban button appear. Pressing the ban button adds the user to an endpoint in Firebase that keeps track of banned users. Banned users cannot post messages. This only applies for the username itself and not a client.
 ### New messages highlight
+Messages no older that an hour have a New tag attached to them. The tag disappears after an hour.
 ## Feature made by [Linn AS](https://github.com/munchkin870411)
 ### Search for user or content
+Using a search bar at the bottom of the screens allows user to filter post-it messages based on either username or content of the post-it message.
 ## Feature made by [Ida L](https://github.com/MetalMuffin)
 ### Fireworks when posting messages

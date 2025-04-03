@@ -18,3 +18,5 @@ When a user posts a message, it is processed by a function that scans for profan
 ## New messages highlight
 # Feature made by [Linn AS](https://github.com/munchkin870411)
 ## Search for user or content
+# Feature made by [Ida L](https://github.com/MetalMuffin)
+## Fireworks when posting messages

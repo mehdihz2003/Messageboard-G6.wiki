@@ -16,6 +16,7 @@ I added animations using anime.js to make the page more dynamic. These animation
 I implemented a dark mode toggle button that allows users to switch between light and dark themes. This feature improves readability and reduces eye strain, providing a more comfortable viewing experience in different lighting conditions.
 ## Reset Button
 This feature adds a button that allows users to remove all messages from the project board at once. It's useful for clearing out old or unnecessary messages, making it easier to keep the board organized and focused on current tasks and discussions.
+# Contributors from other groups
 ## Features made by [Kimiya MF](https://github.com/Kimiya777)
 ### Audio
 ### Ban usernames

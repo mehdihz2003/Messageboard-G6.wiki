@@ -30,3 +30,6 @@ Using a search bar at the bottom of the screens allows user to filter post-it me
 ## Feature made by [Ida L](https://github.com/MetalMuffin)
 ### Fireworks when posting messages
 Fireworks are displayed when posting a new message
+## Feature made by [Marcel C](https://github.com/Marvelmta)
+### Emoji panel
+An emoji panel appears next to the input fields which allows the user to use emojis in their messages

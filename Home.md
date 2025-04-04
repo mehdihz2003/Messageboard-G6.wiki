@@ -1,6 +1,7 @@
 # Welcome to the Messageboard-G6 Wiki!
 
 The project is deployed using Netlify
+
 https://post-it-g6.netlify.app/
 
 ## Contributors

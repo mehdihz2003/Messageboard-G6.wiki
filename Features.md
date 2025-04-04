@@ -9,7 +9,7 @@ I created an eraser element that users can drag onto a post-it note to delete it
 ## Post-It random rotation
 To give each post-it a unique but consistent tilt, I wrote a function that uses the Firebase-generated ID to calculate a small rotation angle. Instead of using true randomness, I hash the ID so that the same post-it always has the same rotation even after reloading. This keeps the board looking playful and dynamic while maintaining consistency.
 ## Color Picker
-The color picker lets users choose a background color for their post-it notes. When a color is selected, it’s stored in a hidden <div> so the script can easily access it when creating new notes. When a post-it is added, the selected color is also saved as part of the note’s data in Firebase. This way, the correct color is applied every time the board loads, keeping the visual layout consistent across sessions.
+The color picker lets users choose a background color for their post-it notes. When a color is selected, it’s stored in a hidden `div` so the script can easily access it when creating new notes. When a post-it is added, the selected color is also saved as part of the note’s data in Firebase. This way, the correct color is applied every time the board loads, keeping the visual layout consistent across sessions.
 # Features made by [Matti W](https://github.com/mattiwalli)  
 ## Like and Dislike
 I created a like and dislike system for messages, where users can express their preferences. Each time a user likes or dislikes a message, the data is updated in real-time in Firebase, ensuring that the feedback is stored and reflected across all devices instantly.

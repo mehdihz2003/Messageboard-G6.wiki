@@ -1,5 +1,7 @@
 # Welcome to the Messageboard-G6 Wiki!
 
+https://post-it-g6.netlify.app/
+
 ## Contributors
 [Mehdi HZ](https://github.com/mehdihz2003)  
 - Project leader

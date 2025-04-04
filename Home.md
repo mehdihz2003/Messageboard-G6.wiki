@@ -31,3 +31,6 @@
 
 [Ida L](https://github.com/MetalMuffin)
 - Fireworks when posting messages
+
+[Marcel C](https://github.com/Marvelmta)
+- Emoji panel for messages
